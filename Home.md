@@ -2,6 +2,8 @@
 
 <img src="https://raw.githubusercontent.com/sn3ksoftware/psiman/master/psiman_logo.png" alt="psiman_logo:Ψ" width="200"/>
 
+![GitHub release (latest SemVer including pre-releases)](https://img.shields.io/github/v/release/sn3ksoftware/psiman?include_prereleases&sort=semver)
+
 As it is written by humans, it is far from perfect.
 If there are any problems (typos and the ilk), please let me know so I can fix it.
 
