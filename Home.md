@@ -4,7 +4,7 @@
 
 current psilib version:
  
-![GitHub release (latest SemVer including pre-releases)](https://img.shields.io/github/v/release/sn3ksoftware/psiman?include_prereleases&sort=semver)
+![GitHub release (latest SemVer including pre-releases)](https://img.shields.io/github/v/release/sn3ksoftware/psilib?include_prereleases&sort=semver)
 
 As it is written by humans, it is far from perfect.
 If there are any problems (typos and the ilk), please let me know so I can fix it.
@@ -13,9 +13,9 @@ If there are any problems (typos and the ilk), please let me know so I can fix i
 
 # About
 
-psilib is a modular json-based package manager written in Python 3, and was inspired by @ywangd [proof of concept](https://github.com/ywangd/psiclient).
+psilib is a modular json-based package manager backend written in Python 3, and was inspired by @ywangd [proof of concept](https://github.com/ywangd/psiclient).
 
-psiman is simply the psilib frontend, allowing easy package maintenance from the command-line.
+psiman is the psilib frontend, allowing easy package maintenance from the command-line.
 
 I decided to adapt the existing [spkg for Libterm](https://github.com/sn3ksoftware/sandpkg/tree/testing) code for the PSI implementation, and this is the result. I reused my own code mainly because the original proof of concept used [Pythonista](http://omz-software.com/pythonista/)-specific modules and could not be ported to other platforms.
 
