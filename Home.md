@@ -11,6 +11,8 @@ If there are any problems (typos and the ilk), please let me know so I can fix i
 
 psilib is a modular json-based package manager written in Python 3, and was inspired by @ywangd [proof of concept](https://github.com/ywangd/psiclient).
 
+psiman is simply the command-line interface that wraps around psilib’s functions, allowing easy package maintenance from the command-line.
+
 I decided to adapt the existing [spkg for Libterm](https://github.com/sn3ksoftware/sandpkg/tree/testing) code for the PSI implementation, and this is the result. I reused my own code mainly because the original proof of concept used [Pythonista](http://omz-software.com/pythonista/)-specific modules and could not be ported to other platforms.
 
 Long story short, it works within a terminal and uses a CLI-wrapper(psiman) to interact with the psilib backend.
