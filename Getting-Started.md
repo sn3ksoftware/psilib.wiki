@@ -18,6 +18,7 @@ Run these commands:
 curl -O https://raw.githubusercontent.com/sn3ksoftware/psiman/master/install.py
 python install.py
 ```
+If you only want to install psilib, run `python install.py -m` instead.
 
 # P.S
-Only Pythonista and Libterm are supported right now. It would not be _that_ hard to add a scheme to install psiman/psilib to Linux/GNU or *nix platforms.
+Only Pythonista and Libterm are supported right now. It would not be _that_ hard to add a scheme to install psiman/psilib to Linux/GNU or *nix platforms, but I would maybe do that later on when psiman/psilib is more stable.
