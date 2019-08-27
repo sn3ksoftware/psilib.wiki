@@ -10,4 +10,14 @@ A command-line interface called [StaSh](https://github.com/ywangd/stash) is requ
 Install with `import requests as r; exec(r.get('https://bit.ly/get-stash').text)`.
 
 # Installation
-## 
+## *nix In A Sandbox (Libterm, Pythonista)
+If you are using Pythonista, run `launch_stash.py` to launch a terminal first.
+
+Run these commands:
+```
+curl -O https://raw.githubusercontent.com/sn3ksoftware/psiman/master/install.py
+python install.py
+```
+
+# P.S
+Only Pythonista and Libterm are supported right now. It would not be _that_ hard to add a scheme to install psiman/psilib to Linux/GNU or *nix platforms.
