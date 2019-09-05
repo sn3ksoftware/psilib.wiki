@@ -1,6 +1,6 @@
 # Prerequisites 
 
-Since psilib/psiman is written in Python, it requires Python 3.5+ and the 3.5+ stdlib(standard library).
+Since psilib/psiman is written in Python, it requires Python 3.6+ and the 3.6+ stdlib(standard library).
 Most dependencies for psiman are already bundled within the psilib backend itself.
 The only 3rd-party package you need to install is [requests](https://pypi.org/project/requests/), which is already pre-installed within [Pythonista](http://omz-software.com/pythonista/) and [Libterm](https://github.com/ColdGrub1384/LibTerm).
 If not already installed, install with `pip install requests`. Try `pip3` instead if pip does not work.
