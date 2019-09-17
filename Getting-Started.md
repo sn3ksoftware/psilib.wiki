@@ -15,7 +15,7 @@ If you are using Pythonista, run `launch_stash.py` to launch a terminal first.
 
 Run these commands:
 ```
-curl -O https://raw.githubusercontent.com/sn3ksoftware/psilib/master/install.py
+curl -o install.py https://raw.githubusercontent.com/sn3ksoftware/psilib/master/install.py
 python install.py
 ```
 If you only want to install psilib, run `python install.py -m` instead.
