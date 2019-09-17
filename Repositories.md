@@ -3,7 +3,7 @@
 So far, there are only two (offical) repos to choose from: both are already preloaded in
 `~/Documents/.psicfg/repo/repolist.json`.
 
-To add the repo, run `psicli add <url>`.
+To add the repo, run `psicli addrepo <url>`.
 
 ## Offical repos
 
